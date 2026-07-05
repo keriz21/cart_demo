@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
 import ProductList from "./components/ProductList";
-import Cartlist from "./components/Cartlist";
+import CartList from "./components/CartList";
 import { products } from "./data/products";
 
 const App = () => {
@@ -64,7 +64,7 @@ const App = () => {
 				</div>
 
 				<div className="cart-section">
-					<Cartlist
+					<CartList
 						cartItems={cartItems}
 						onAddItem={handleAddToCart}
 						onRemoveItem={handleRemoveItem}
