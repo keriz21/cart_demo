@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 import Header from "./components/Header";
+import Footer from "./components/Footer";
 import ProductList from "./components/ProductList";
 import Cartlist from "./components/Cartlist";
 import { products } from "./data/products";
@@ -71,6 +72,8 @@ const App = () => {
 					/>
 				</div>
 			</div>
+
+			<Footer />
 		</div>
 	);
 };

@@ -185,6 +185,20 @@ body {
   transform: scale(0.98);
 }
 
+/* Footer */
+.store-footer {
+  margin-top: 48px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-color);
+  text-align: center;
+}
+
+.store-footer__text {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
 /* ========================================================
    STYLE DETAIL PANEL KERANJANG (CART LIST PANEL)
    ======================================================== */
